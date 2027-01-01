@@ -1,0 +1,13 @@
+data/isolet.zip
+data/mnist.npz
+data/train.gz
+data/labels.gz
+data/kmnist-train-imgs.npz
+data/kmnist-train-labels.npz
+data/kmnist-test-labels.npz
+data/kmnist-test-imgs.npz
+data/c10.tar.gz
+data/c100.tar.gz
+data/novel.txt
+data/usps.bz2
+data/usps.t.bz2

@@ -1,0 +1,6 @@
+test_all_directions (test_archive.Archive.test_all_directions) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.080s
+
+OK

@@ -1,0 +1,11 @@
+speech max derivative error 1.5005022988012762e-09
+proxy max derivative error 1.7552409525833923e-10
+dense max derivative error 4.1624968749598423e-10
+conv max derivative error 9.696128205893828e-10
+200 raw direction bounds and primal identities passed. Max scale deviation 1.0049079665479217e-12
+Six first update checks passed
+Standalone update versus benchmark passed for 3 modes, 2 batch sizes and 10 steps each
+24 paired interrupted runs. Max absolute deviation 0.0
+All stages passed, including 1008 trials
+('ok',)
+Archived CSVs byte-identical. SQLite rows identical. Source manifest passed.

@@ -1,0 +1,5 @@
+# Preserve exact archived bytes, including CRLF CSV records on all platforms.
+* -text
+*.pdf binary
+*.sqlite binary
+*.csv whitespace=cr-at-eol

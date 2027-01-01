@@ -1,0 +1,1 @@
+636 rows including checkpoints, maximum absolute deviation 0.0

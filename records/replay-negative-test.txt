@@ -1,0 +1,2 @@
+Temporary v1 copy with +0.01 injected into validation loss. python -O replay.py exited 1 as expected.
+ValueError: absolute error 0.010000000000000009 exceeds 1e-06

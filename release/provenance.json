@@ -1,0 +1,45 @@
+{
+  "status": "Retrospective description. The rc.1 snapshot represents the archived release, not measured job-time code hashes. Formatting may differ. The additional six evaluations used that snapshot with matched.py.",
+  "host": "Intel Core i5-11300H, Linux x86_64, single compute thread, shared host",
+  "environment": "environment-cpu.txt",
+  "original_local_commit": "9f29ef4835ec771b9dc584ad997af99d7415abaf",
+  "rc1_sources": {
+    "geometry.py": "05918d38f5eb9c5432cf6610fd852e8ad4bd0da479b76536874ea1997206da3c",
+    "modern.py": "d46b78b56d7fda3215dd3238743ceb534ff340244fb692ec91dc014828cabb9b",
+    "wide.py": "2f7c65fb8763bc3d100dde94ca14d20fbd3045f514fd10564476e585994ca975",
+    "timed_search.py": "06138575b1812752f0d6ac91bb29a802ae02de81552cf5b2b9af8c14c0235a2f",
+    "datasets.py": "46242af990e5f4c7500ca063ad97849f98162546b97907ed23c0ef266fcd0c09",
+    "analysis.py": "2cd02ea50ce037a34f1ea86c1945da3a8b0c37ce8fe9118497122443577a6f9b",
+    "core.py": "1eceda44d2cb247ea1d619ec1719cd48f8392ef7fb152ea255416832e93703dc",
+    "v1/lab.py": "562ce4571fc474f4c72ba6a9c4c5ac84356c9fe6ce87176ba4899f2af2dae419",
+    "audit.py": "3bc3d3185c19216011b50aa96bd5539dc59ae3802bdeb0da203e732b6298376b"
+  },
+  "current_sources": {
+    "geometry.py": "70fb4a60c0ea3426930aebddd0346bca1cd3a55619ad77186b37965ab10e1292",
+    "modern.py": "5193eb57d4df0b28e9f83875177e437424619e5dbd7a82100d7f2b1565175489",
+    "wide.py": "990b6a4caf336920a04e146a5034b7a1c8c262d19265ed6fa56f162cbaa116d3",
+    "timed_search.py": "fab29adb15de42371e9e303e99a7c73ca5e86820471fbe5308358b2a4e96a2a3",
+    "datasets.py": "46242af990e5f4c7500ca063ad97849f98162546b97907ed23c0ef266fcd0c09",
+    "analysis.py": "2cd02ea50ce037a34f1ea86c1945da3a8b0c37ce8fe9118497122443577a6f9b",
+    "core.py": "1eceda44d2cb247ea1d619ec1719cd48f8392ef7fb152ea255416832e93703dc",
+    "v1/lab.py": "562ce4571fc474f4c72ba6a9c4c5ac84356c9fe6ce87176ba4899f2af2dae419",
+    "audit.py": "ec20092382cc622d3a5fe70e65b2983e5b00cc241247982d5d3ff5ae50debf99",
+    "matched.py": "b5659731c692547c8d3b9649adea74f06cab03ec2fe3788e55c4e5551ecfd867",
+    "protocol.py": "571bdbe420c111a7ac5192383947da0ef95cc38be522bbf3da85edad70c784f8",
+    "verify_release.py": "97fc195f5a77b01b927b30656ae026797bd338e22efac4766a531a014509b771",
+    "release_analysis.py": "46be0e6c938023ba4cae401f60e1c5d62ce3224b01a211abb84238864488682e",
+    "environment-cpu.txt": "7ef812264cb481c492a20f335657e4965feb28d743f1e08eeff51da49f317cd6",
+    "svhn.py": "d63f9f8288566348235e6ac4a22a9e970ec887b94907ec6e95f039b035c88bbd",
+    "calibration.py": "3e21ae7e3ccb2a6da58e2315335ca76dd6cd8bb4222afe6b4bde9834f1aadda0",
+    "optical.py": "7780f478cd7c8a498220d357c749222e0eb1be1b3ead383c2c704fa99ac01023",
+    "predictions.py": "3ec97c179db03952059c7d6896b2bf3de9e0c3a3ddac9e5abb8d738029a6ec4f",
+    "transfer_check.py": "3ef884836b3c8f473bc8f956e1ff3a215af6315f3692486910c50ca6fa507470"
+  },
+  "evidence": {
+    "release/matched.jsonl": "437e0104c011275326aa7c1a588c1e184c4df8a2e29adec8d7aec9a4824b04f6",
+    "release/optical.jsonl": "0322e7893a5705e4d81355bac6e73ac57f04640c4532bb3d4e8e1eac65cff732",
+    "release/reserved.jsonl": "f0f362f23aa48c2c5eac3d4d9f42ed5240c76a7b854bb3a3b3df98111d001f8f",
+    "release/timed_search.jsonl": "c84cc7482ff26f2df650da47c077d71b896962764aa7a44388d62972c1c8a9e9",
+    "release/wide.jsonl": "be52e7e20072d01218b61ae1d2988f4dc6aa4041c7d4f757be73c8fe4b7c828f"
+  }
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the research study and the exact code revision used. See RIGHTS.md for licensing by artifact."
+title: "When does filtering errors help learning?"
+type: software
+authors:
+  - name: "FKXGX"
+repository-code: "https://github.com/FKXGX/batch-geometry-optimizer"
+license: MIT
+version: "0.3.0-rc.2"
+abstract: "Reproducible small-model experiments on input and error preconditioning, confidence calibration and training cost."
+keywords:
+  - neural optimization
+  - preconditioning
+  - calibration
+  - reproducibility

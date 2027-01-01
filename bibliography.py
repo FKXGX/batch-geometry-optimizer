@@ -1,0 +1,148 @@
+"""Linked source index for this revision. Preprints are identified by their source version."""
+
+sources = [
+    (
+        "S. Amari",
+        "Natural Gradient Works Efficiently in Learning",
+        "Neural Computation 10, 1998",
+        "doi.org/10.1162/089976698300017746",
+    ),
+    (
+        "J. Martens and R. Grosse",
+        "Optimizing Neural Networks with Kronecker-factored Approximate Curvature",
+        "ICML 2015",
+        "proceedings.mlr.press/v37/martens15.html",
+    ),
+    (
+        "T. Frerix et al.",
+        "Proximal Backpropagation",
+        "ICLR 2018",
+        "openreview.net/pdf?id=ByeqORgAW",
+    ),
+    (
+        "E. Amid, R. Anil and M. Warmuth",
+        "LocoProp: Enhancing BackProp via Local Loss Optimization",
+        "AISTATS 2022",
+        "proceedings.mlr.press/v151/amid22a.html",
+    ),
+    (
+        "F. Benzing",
+        "Gradient Descent on Neurons and its Link to Approximate Second-order Optimization",
+        "ICML 2022",
+        "proceedings.mlr.press/v162/benzing22a.html",
+    ),
+    (
+        "F. Petersen et al.",
+        "ISAAC Newton: Input-based Approximate Curvature for Newton’s Method",
+        "ICLR 2023, Theorems 2–3",
+        "graphics.uni-konstanz.de/publikationen/Petersen2023Isaac/paper.pdf",
+    ),
+    (
+        "S. Soori et al.",
+        "TENGraD: Time-Efficient Natural Gradient Descent with Exact Fisher-Block Inversion",
+        "arXiv v4, 2022",
+        "arxiv.org/abs/2106.03947",
+    ),
+    (
+        "T. Yu et al.",
+        "Gradient Surgery for Multi-Task Learning",
+        "NeurIPS 2020",
+        "proceedings.neurips.cc/paper_files/paper/2020/hash/3fe78a8acf5fda99de95303940a2420c-Abstract.html",
+    ),
+    (
+        "V. Gupta et al.",
+        "Shampoo: Preconditioned Stochastic Tensor Optimization",
+        "ICML 2018",
+        "proceedings.mlr.press/v80/gupta18a.html",
+    ),
+    (
+        "A. Cutkosky and H. Mehta",
+        "Momentum Improves Normalized SGD",
+        "ICML 2020",
+        "proceedings.mlr.press/v119/cutkosky20b.html",
+    ),
+    (
+        "S. Deng et al.",
+        "RMNP: Row-Momentum Normalized Preconditioning for Scalable Matrix-Based Optimization",
+        "ICML 2026",
+        "proceedings.mlr.press/v306/deng26q.html",
+    ),
+    (
+        "R. Xu, J. Li and Y. Lu",
+        "On the Width Scaling of Neural Optimizers Under Matrix Operator Norms I: Row/Column Normalization and Hyperparameter Transfer",
+        "arXiv, 2026",
+        "arxiv.org/abs/2603.09952",
+    ),
+    (
+        "I. Loshchilov and F. Hutter",
+        "Decoupled Weight Decay Regularization",
+        "ICLR 2019",
+        "openreview.net/pdf?id=Bkg6RiCqY7",
+    ),
+    (
+        "K. Jordan",
+        "Muon: An optimizer for hidden layers in neural networks",
+        "Technical post, 2024",
+        "kellerjordan.github.io/posts/muon/",
+    ),
+    (
+        "PyTorch contributors",
+        "Muon optimizer",
+        "API reference, experiments used 2.9.1+cpu",
+        "docs.pytorch.org/docs/stable/generated/torch.optim.Muon.html",
+    ),
+    (
+        "C. Guo et al.",
+        "On Calibration of Modern Neural Networks",
+        "ICML 2017",
+        "proceedings.mlr.press/v70/guo17a.html",
+    ),
+    (
+        "K. He et al.",
+        "Deep Residual Learning for Image Recognition",
+        "CVPR 2016",
+        "openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf",
+    ),
+    (
+        "A. Vaswani et al.",
+        "Attention Is All You Need",
+        "NeurIPS 2017",
+        "proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+    ),
+    (
+        "A. Dosovitskiy et al.",
+        "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+        "ICLR 2021",
+        "arxiv.org/abs/2010.11929",
+    ),
+    (
+        "ROIS-DS Center for Open Data in the Humanities",
+        "Kuzushiji-MNIST",
+        "Dataset repository",
+        "github.com/rois-codh/kmnist",
+    ),
+    (
+        "Keras contributors",
+        "MNIST digits classification dataset",
+        "Dataset documentation",
+        "keras.io/api/datasets/mnist/",
+    ),
+    (
+        "LIBSVM maintainers",
+        "USPS, multiclass classification collection",
+        "Training and test distributions",
+        "www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#usps",
+    ),
+    (
+        "A. Krizhevsky, V. Nair and G. Hinton",
+        "CIFAR-10 and CIFAR-100",
+        "Official dataset page",
+        "www.cs.toronto.edu/~kriz/cifar.html",
+    ),
+    (
+        "A. Karpathy",
+        "Tiny Shakespeare text corpus",
+        "char-rnn data repository",
+        "github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt",
+    ),
+]

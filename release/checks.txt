@@ -1,0 +1,62 @@
+Local CPU review checks, Python 3.12.14 and PyTorch 2.9.1+cpu
+python -m unittest -v test_geometry test_archive test_release
+test_causality (test_geometry.Tests.test_causality) ... ok
+test_cuda (test_geometry.Tests.test_cuda) ... skipped 'CUDA device unavailable'
+test_degenerate (test_geometry.Tests.test_degenerate) ... ok
+test_factor_gradients (test_geometry.Tests.test_factor_gradients) ... ok
+test_gradcheck (test_geometry.Tests.test_gradcheck) ... ok
+test_legacy_threshold (test_geometry.Tests.test_legacy_threshold) ... ok
+test_multistep (test_geometry.Tests.test_multistep) ... ok
+test_muon (test_geometry.Tests.test_muon) ... ok
+test_native_muon_storage (test_geometry.Tests.test_native_muon_storage) ... ok
+test_overflow_is_atomic (test_geometry.Tests.test_overflow_is_atomic) ... ok
+test_reference (test_geometry.Tests.test_reference) ... ok
+test_reject (test_geometry.Tests.test_reject) ... ok
+test_repeated_rows_scale_both_grams (test_geometry.Tests.test_repeated_rows_scale_both_grams) ... ok
+test_replay_guards (test_geometry.Tests.test_replay_guards) ... ok
+test_reused (test_geometry.Tests.test_reused) ... ok
+test_scale_and_permutation (test_geometry.Tests.test_scale_and_permutation) ... ok
+test_sgd_adamw (test_geometry.Tests.test_sgd_adamw) ... ok
+test_all_directions (test_archive.Archive.test_all_directions) ... ok
+test_block_gram_reference (test_release.Release.test_block_gram_reference) ... ok
+test_changed_source (test_release.Release.test_changed_source) ... ok
+test_control_honors_external_gradient (test_release.Release.test_control_honors_external_gradient) ... ok
+test_digit_domains (test_release.Release.test_digit_domains) ... ok
+test_direct_penalty_is_atomic (test_release.Release.test_direct_penalty_is_atomic) ... ok
+test_edited_or_missing_gradient (test_release.Release.test_edited_or_missing_gradient) ... ok
+test_failed_validation_serializes (test_release.Release.test_failed_validation_serializes) ... ok
+test_failure_charge (test_release.Release.test_failure_charge) ... ok
+test_huge_correlated_rows (test_release.Release.test_huge_correlated_rows) ... ok
+test_inconsistent_release_records (test_release.Release.test_inconsistent_release_records) ... ok
+test_invalid_group_after_construction (test_release.Release.test_invalid_group_after_construction) ... ok
+test_manifest_coverage (test_release.Release.test_manifest_coverage) ... ok
+test_noncontiguous_convolution (test_release.Release.test_noncontiguous_convolution) ... ok
+test_nonfinite_gradients (test_release.Release.test_nonfinite_gradients) ... ok
+test_overflow_after_normalization_is_atomic (test_release.Release.test_overflow_after_normalization_is_atomic) ... ok
+test_parameters_match_protocol (test_release.Release.test_parameters_match_protocol) ... ok
+test_release_analysis_rejects_wrong_rates (test_release.Release.test_release_analysis_rejects_wrong_rates) ... ok
+test_rescale_cancellation (test_release.Release.test_rescale_cancellation) ... ok
+test_reserved_mismatch (test_release.Release.test_reserved_mismatch) ... ok
+test_second_backward_rejected (test_release.Release.test_second_backward_rejected) ... ok
+test_selection_rejects_bad_seeds_and_failures (test_release.Release.test_selection_rejects_bad_seeds_and_failures) ... ok
+test_svhn_failures (test_release.Release.test_svhn_failures) ... ok
+test_svhn_missing_test_prevents_study (test_release.Release.test_svhn_missing_test_prevents_study) ... ok
+test_svhn_selection_and_report (test_release.Release.test_svhn_selection_and_report) ... ok
+test_zero_input_regularization (test_release.Release.test_zero_input_regularization) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 2.571s
+
+OK (skipped=1)
+python svhn.py <new-directory>
+Finished 6 tuning and 6 evaluation trials. Synthetic smoke only.
+python verify_release.py --replay (before final nonfinite checkpoint guard)
+Release code and evidence digests verified.
+wide 21 CPU evaluations, maximum deviation 0.0
+timed_search 2 CPU evaluations, maximum deviation 0.0
+matched 2 CPU evaluations, maximum deviation 0.0
+python predictions.py <new-directory>
+kmnist 180 max abs 4.440892098500626e-16
+mnist 180 max abs 4.440892098500626e-16
+usps 180 max abs 2.220446049250313e-16
+optical 180 max abs 3.3306690738754696e-16
