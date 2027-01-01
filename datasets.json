@@ -1,0 +1,34 @@
+{
+  "isolet.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/54/isolet.zip",
+    "sha256": "fe2e0d45f1057d112e051d309070992fc178e7f6922cc7b4e8b2bd310303a053"
+  },
+  "mnist.npz": {
+    "url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz",
+    "sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1"
+  },
+  "train.gz": {
+    "url": "https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/train-images-idx3-ubyte.gz",
+    "sha256": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84"
+  },
+  "labels.gz": {
+    "url": "https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/train-labels-idx1-ubyte.gz",
+    "sha256": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845"
+  },
+  "kmnist-train-imgs.npz": {
+    "url": "https://codh.rois.ac.jp/kmnist/dataset/kmnist/kmnist-train-imgs.npz",
+    "sha256": "11d69e17c8fd294905864aef177fd10c2185e5a3655f4da03d72ea5a64c17a72"
+  },
+  "kmnist-train-labels.npz": {
+    "url": "https://codh.rois.ac.jp/kmnist/dataset/kmnist/kmnist-train-labels.npz",
+    "sha256": "a325c877035602cb9b9ba54f4194a2a1b5f718026a463db5b5e0cdc124c03720"
+  },
+  "kmnist-test-labels.npz": {
+    "url": "https://codh.rois.ac.jp/kmnist/dataset/kmnist/kmnist-test-labels.npz",
+    "sha256": "660f13a4705431ea2a6391c41ecbe384cd0d932c595a101ec4f3b8989e785046"
+  },
+  "kmnist-test-imgs.npz": {
+    "url": "https://codh.rois.ac.jp/kmnist/dataset/kmnist/kmnist-test-imgs.npz",
+    "sha256": "692d824896bec8f3c357ebf7a0fe904ed67ac632ce953d0b58f7fbef7bb27d87"
+  }
+}

@@ -1,0 +1,1 @@
+26 rows, maximum absolute deviation 0.0 above 1e-6 0
